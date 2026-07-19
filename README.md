@@ -35,3 +35,4 @@ Codex accelerated development by incrementally generating and validating focused
 ## Production improvements
 
 Before production deployment, replace local SQLite and filesystem storage with PostgreSQL and encrypted object storage. Add authenticated user/tenant authorization, malware scanning, OCR for scanned PDFs, background job queues, secret management, observability, evaluation datasets, rate limiting, audit logs, and retention/deletion controls. Use managed LLM credentials and data-processing settings appropriate to applicable privacy and insurance regulations.
+# PolicyLense
